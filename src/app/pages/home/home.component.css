@@ -14,7 +14,7 @@ body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; }
 }
 
 .brand {
-  font-size: 20px;
+  font-size: 30px;
   font-weight: 700;
   color: #252424;
 }
@@ -25,7 +25,8 @@ body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; }
 }
 
 .nav-link {
-  font-size: 14px;
+  font-weight: 700;
+  font-size: 14px; 
   color: #444;
   cursor: pointer;
   transition: color 0.2s;
@@ -34,7 +35,7 @@ body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; }
 .nav-link:hover { color: #3a7bd5; }
 .nav-link.logout:hover { color: #c0392b; }
 .nav-link.login-btn {
-  background: #838797;
+  background: #4b5eab;
   color: white;
   padding: 6px 16px;
   border-radius: 20px;
@@ -44,7 +45,7 @@ body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; }
 
 /* Hero */
 .hero-banner {
-  background: #7c89c1;
+  background: #162152;
   color: white;
   text-align: center;
   padding: 32px 20px;
